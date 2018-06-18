@@ -1,8 +1,12 @@
-# Current Errors:
+# OpenCV Tutorial on POSIT
+
+[https://github.com/opencv/opencv/wiki/Posit](https://github.com/opencv/opencv/wiki/Posit)
+
+# Current Errors
 
 ## File: VO_Algs_Recognition.cpp
 
-## Function:
+## Function CalcAbsoluteOrientations()
 ```
 /**
  * @brief   Calculate object's absolute orientations
