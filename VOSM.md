@@ -8,6 +8,7 @@ $ mkdir build
 $ cd build
 $ ccmake ../
 $ make -j8
+$ make install
 ```
 
 # How to use:
