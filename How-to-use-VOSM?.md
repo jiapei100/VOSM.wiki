@@ -219,7 +219,7 @@ Let's just take **ASM_PROFILEND** as an example.
 $ testsmfitting -o "./output/" -t "ASM_PROFILEND" -i "./images/testing/" -a "./annotations/testing/" -d "IMM" -s true -r true
 ```
 
-will generate all fitted images, some are well fitted:
+All fitted images are generated under current folder, some are well fitted:
 
 | 11-1m.jpg | 33-4m.jpg | 40-6m.jpg |
 |:----------:|:----------:|:----------:|
