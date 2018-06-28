@@ -249,4 +249,4 @@ The fitting process can also be recorded for each image if the parameter "-r" is
 | ![15.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/15.jpg) | ![16.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/16.jpg) |  |
 
 
-Clearly, the [technology of pyramids](https://en.wikipedia.org/wiki/Pyramid_(image_processing)) is adopted during the fitting process.
+Clearly, the [technology of pyramids](https://en.wikipedia.org/wiki/Pyramid_%28image_processing%29) is adopted during the fitting process.
