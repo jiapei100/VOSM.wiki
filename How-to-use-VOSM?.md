@@ -185,14 +185,14 @@ Under folder **TextureModel**, 3 key images are generated:
 
 | Reference.jpg | edges.jpg | ellipses.jpg |
 |:----------:|:----------:|:----------:|
- | ![Reference.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/TextureModel/Reference.jpg) | ![edges.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/TextureModel/edges.jpg) |  ![ellipses](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/TextureModel/ellipses.jpg) |
+ | ![Reference.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/TextureModel/Reference.jpg) | ![edges.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/TextureModel/edges.jpg) |  ![ellipses](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/TextureModel/ellipses.jpg) |
 
 
 Under folder **AAMICIA**, another 3 key images are generated:
 
 | m_IplImageTempFace.jpg | m_IplImageTempFaceX.jpg | m_IplImageTempFaceY.jpg |
 |:----------:|:----------:|:----------:|
-| ![m_IplImageTempFace.jpg - same as Rference.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/AAMICIA/m_IplImageTempFace.jpg) | ![m_IplImageTempFaceX.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/AAMICIA/m_IplImageTempFaceX.jpg) | ![m_IplImageTempFaceY.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/AAMICIA/m_IplImageTempFaceY.jpg) |
+| ![m_IplImageTempFace.jpg - same as Rference.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/AAMICIA/m_IplImageTempFace.jpg) | ![m_IplImageTempFaceX.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/AAMICIA/m_IplImageTempFaceX.jpg) | ![m_IplImageTempFaceY.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/AAMICIA/m_IplImageTempFaceY.jpg) |
 
 
 ### testsmfitting
@@ -223,30 +223,30 @@ All fitted images are generated under current folder, some are well fitted:
 
 | 11-1m.jpg | 33-4m.jpg | 40-6m.jpg |
 |:----------:|:----------:|:----------:|
-| ![11-1m.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/WellFitted/11-1m.jpg) | ![33-4m.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/WellFitted/33-4m.jpg) |  ![40-6m](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/WellFitted/40-6m.jpg) |
+| ![11-1m.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/WellFitted/11-1m.jpg) | ![33-4m.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/WellFitted/33-4m.jpg) |  ![40-6m](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/WellFitted/40-6m.jpg) |
 
 others are **NOT** well fitted:
 
 | 12-3f.jpg | 20-6m.jpg | 23-4m.jpg |
 |:----------:|:----------:|:----------:|
-| ![12-3f.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/NOTWellFitted/12-3f.jpg) | ![20-6m.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/NOTWellFitted/20-6m.jpg) |  ![23-4m](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/NOTWellFitted/23-4m.jpg) |
+| ![12-3f.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/NOTWellFitted/12-3f.jpg) | ![20-6m.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/NOTWellFitted/20-6m.jpg) |  ![23-4m](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/NOTWellFitted/23-4m.jpg) |
 
 
 The fitting process can also be recorded for each image if the parameter "-r" is enabled by ```-r true```. Let's take a look at what's in folder **40-6m**.
 
 | 00.jpg | 01.jpg | 02.jpg |
 |:----------:|:----------:|:----------:|
-| ![00.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/00.jpg) | ![01.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/01.jpg) | ![02.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/02.jpg) |
+| ![00.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/00.jpg) | ![01.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/01.jpg) | ![02.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/02.jpg) |
 | 03.jpg | 04.jpg | 05.jpg |
-| ![03.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/03.jpg) | ![04.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/04.jpg) | ![05.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/05.jpg) |
+| ![03.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/03.jpg) | ![04.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/04.jpg) | ![05.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/05.jpg) |
 | 06.jpg | 07.jpg | 08.jpg |
-| ![06.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/06.jpg) | ![07.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/07.jpg) | ![08.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/08.jpg) |
+| ![06.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/06.jpg) | ![07.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/07.jpg) | ![08.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/08.jpg) |
 | 09.jpg | 10.jpg | 11.jpg |
-| ![09.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/09.jpg) | ![10.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/10.jpg) | ![11.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/11.jpg) |
+| ![09.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/09.jpg) | ![10.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/10.jpg) | ![11.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/11.jpg) |
 | 09.jpg | 10.jpg | 11.jpg |
-| ![12.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/12.jpg) | ![13.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/13.jpg) | ![14.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/14.jpg) |
+| ![12.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/12.jpg) | ![13.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/13.jpg) | ![14.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/14.jpg) |
 | 15.jpg | 16.jpg |  |
-| ![15.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/15.jpg) | ![16.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vosm/IMM/FittingResults/40-6m/16.jpg) |  |
+| ![15.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/15.jpg) | ![16.jpg](https://raw.githubusercontent.com/LongerVision/Resource/master/vision/vosm/IMM/FittingResults/40-6m/16.jpg) |  |
 
 
 Clearly, the [technology of pyramids](https://en.wikipedia.org/wiki/Pyramid_%28image_processing%29) is adopted during the fitting process.
